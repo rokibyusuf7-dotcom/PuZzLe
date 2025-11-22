@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ultimate Memory Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Ultimate Memory Game</h1>
+  </header>
+
+  <div id="hud">
+    <span id="playerNameDisplay"></span>
+    <span id="level">Level: 1</span>
+    <span id="moves">Moves: 0</span>
+    <span id="time">Time: 0s</span>
+    <button id="leaderboardBtn">🏆</button>
+    <button id="settingsBtn">⚙️</button>
+  </div>
+
+  <div id="rewardBanner">🎁 Daily Reward Collected: +3 Stars!</div>
+
+  <div id="game"></div>
+
+  <div id="winOverlay">
+    <h2>🎉 Level Complete! 🎉</h2>
+    <p id="results"></p>
+    <button id="nextLevelBtn">Next Level ▶</button>
+  </div>
+
+  <div id="settingsPopup">
+    <h2>Settings</h2>
+
+    <label>Theme:</label>
+    <select id="theme">
+      <option>Light</option>
+      <option>Dark</option>
+      <option>Neon</option>
+      <option>Galaxy</option>
+      <option>Pixel</option>
+      <option>Candy Pop</option>
+    </select>
+
+    <button id="saveSettings">Save</button>
+  </div>
+
+  <div id="leaderboardPopup">
+    <h2>🏆 Leaderboard</h2>
+    <ul id="leaderboardList"></ul>
+    <button id="closeLeaderboard">Close</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
